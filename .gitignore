@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Airflow
+logs/
+
+# Local env
+.env
+
+# Data files (raw/processed)
+data/input/*.csv
+data/output/*.csv
+data/output/*.parquet
+data/output/tmp/
+
+# OS
+.DS_Store
